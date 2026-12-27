@@ -173,31 +173,6 @@ p{margin:0;line-height:1.58;font-size:16px}
 .cuenta b{display:block;font-family:"Cormorant Garamond",serif;font-size:26px;line-height:1.1;color:var(--rose);font-weight:600}
 .cuenta small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#6c5c58}
 
-.galeria-wrap{width:100%;display:flex;flex-direction:column;gap:10px}
-.carrusel-viewport{
-  position:relative;width:100%;max-width:360px;max-height:400px;margin:0 auto;aspect-ratio:4/5;border-radius:14px;overflow-x:auto;overflow-y:hidden;
-  scroll-snap-type:x mandatory;scroll-behavior:smooth;display:flex;
-  border:1.5px solid rgba(197,155,67,.55);box-shadow:0 12px 26px rgba(46,38,36,.16);
-  background:#ece4d7;scrollbar-width:none;-webkit-overflow-scrolling:touch;
-}
-.carrusel-viewport::-webkit-scrollbar{display:none}
-.slide-foto{position:relative;flex:0 0 100%;width:100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;cursor:zoom-in}
-.slide-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
-.slide-caption{
-  position:absolute;inset:auto 0 0 0;padding:28px 16px 14px;
-  background:linear-gradient(to top, rgba(28,20,22,.72) 0%, transparent 100%);
-  color:#fffaf2;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;text-align:center;pointer-events:none;
-}
-.carrusel-controles{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 4px}
-.flecha-btn{
-  width:38px;height:38px;border-radius:50%;border:1px solid rgba(197,155,67,.6);background:#fff;
-  color:#8c3b4e;font-size:18px;line-height:1;display:grid;place-items:center;cursor:pointer;
-  box-shadow:0 4px 12px rgba(46,38,36,.1);
-}
-.dots-row{display:flex;align-items:center;justify-content:center;gap:7px;flex:1}
-.dot-btn{width:8px;height:8px;padding:0;border:0;border-radius:999px;background:rgba(197,155,67,.35);cursor:pointer;transition:width .25s ease, background-color .25s ease}
-.dot-btn.activa{width:22px;background:var(--rose)}
-
 .drape-card{
   position:relative;width:100%;border-radius:14px;padding:20px 16px 22px;
   background:linear-gradient(180deg, rgba(255,253,249,.78), rgba(246,239,228,.74));border:1px solid rgba(197,155,67,.42);
@@ -252,7 +227,6 @@ input.err{border-color:#c0392b;box-shadow:0 0 0 2px rgba(192,57,43,.2)}
 .hotel{font-size:12.5px;line-height:1.4;color:#6c5c58}
 .hotel a{color:var(--rose);text-decoration:underline}
 
-
 /* Baraja de cartas con relieve al final de la invitación */
 .baraja-sec{gap:16px}
 .baraja-wrap{
@@ -280,14 +254,18 @@ input.err{border-color:#c0392b;box-shadow:0 0 0 2px rgba(192,57,43,.2)}
 }
 .carta-boda img{width:100%;height:100%;object-fit:cover;object-position:50% 24%;display:block;pointer-events:none}
 .carta-pie{
-  position:absolute;inset:auto 0 0 0;z-index:3;padding:30px 16px 14px;
-  background:linear-gradient(to top, rgba(28,20,22,.82) 0%, rgba(28,20,22,.35) 62%, transparent 100%);
-  color:#fffaf2;display:flex;align-items:flex-end;justify-content:space-between;gap:8px;pointer-events:none;
+  position:absolute;inset:auto 0 0 0;z-index:3;padding:28px 16px 14px;
+  background:linear-gradient(to top, rgba(28,20,22,.78) 0%, rgba(28,20,22,.28) 62%, transparent 100%);
+  color:#fffaf2;display:flex;align-items:flex-end;justify-content:center;pointer-events:none;
 }
-.carta-pie span{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:19px}
-.carta-pie small{font-family:"Jost",sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.carta-pie span{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:20px}
 .baraja-controles{
   display:flex;align-items:center;justify-content:center;gap:14px;width:100%;
+}
+.flecha-btn{
+  width:38px;height:38px;border-radius:50%;border:1px solid rgba(197,155,67,.6);background:#fff;
+  color:#8c3b4e;font-size:18px;line-height:1;display:grid;place-items:center;cursor:pointer;
+  box-shadow:0 4px 12px rgba(46,38,36,.1);
 }
 .baraja-contador{
   font-family:"Cormorant Garamond",serif;font-size:17px;letter-spacing:.12em;color:#5c4b47;min-width:68px;text-align:center;
@@ -337,7 +315,7 @@ input.err{border-color:#c0392b;box-shadow:0 0 0 2px rgba(192,57,43,.2)}
         <path d="M40 70c45 10 70 35 80 75M260 70c-45 10-70 35-80 75M40 350c45-10 70-35 80-75M260 350c-45-10-70-35-80-75"/>
       </g>
     </svg>
-    <img class="sobre-foto-completa" src="fotos/fondo-acuarela.jpg.jpg" alt="Elena y Raúl" onerror="this.style.display='none'">
+    <img class="sobre-foto-completa" data-foto="foto1" src="fotos/foto1.jpg" alt="Elena y Raúl">
     <div class="sobre-top-badge">Save the date · 04 · 09 · 2027</div>
     <div class="solapa-izq" aria-hidden="true"></div>
     <div class="solapa-der" aria-hidden="true"></div>
@@ -357,7 +335,7 @@ input.err{border-color:#c0392b;box-shadow:0 0 0 2px rgba(192,57,43,.2)}
       <div class="script-title">Elena &amp; Raúl</div>
       <div class="sub-serif">Un día inolvidable en Finca de la Plata</div>
       <div class="hero-frame" data-zoom="Elena & Raúl · 4 de septiembre de 2027">
-        <img src="fotos/foto1.jpg.jpg" alt="Elena y Raúl" onerror="this.parentNode.classList.add('vacio')">
+        <img data-foto="foto2" src="fotos/foto2.jpg" alt="Elena y Raúl">
         <div class="hero-overlay">
           <div class="fecha-hero">04 · septiembre · 2027 · Cubas de la Sagra</div>
           <div class="cta-hero">Toca la foto para verla ampliada</div>
@@ -407,7 +385,7 @@ input.err{border-color:#c0392b;box-shadow:0 0 0 2px rgba(192,57,43,.2)}
         <div class="drape-content">
           <div class="script-title" style="font-size:48px;margin-top:14px">El lugar</div>
           <div class="lugar-foto" data-zoom="Finca de la Plata · Cubas de la Sagra">
-            <img src="fotos/foto4.jpg.jfif" alt="Finca de la Plata" onerror="this.parentNode.classList.add('vacio')">
+            <img data-foto="foto3" src="fotos/foto3.jpg" alt="Finca de la Plata">
           </div>
           <p style="font-size:18px"><b style="font-weight:500">Finca de la Plata</b><br><span style="color:#6c5c58">Cubas de la Sagra</span></p>
           <a class="btn suave" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Finca+de+la+Plata+Cubas+de+la+Sagra">Abrir en Google Maps</a>
@@ -471,12 +449,11 @@ input.err{border-color:#c0392b;box-shadow:0 0 0 2px rgba(192,57,43,.2)}
       <p>Vuestra presencia es el mejor regalo. Si además queréis tener un detalle con nosotros, podéis hacerlo en nuestra cuenta.</p>
       <button class="btn" id="verDatos" type="button">Ver datos</button>
       <div class="hero-frame" style="aspect-ratio:4/3;max-height:260px;margin-top:8px" data-zoom="Gracias por estar · Elena & Raúl">
-        <img src="fotos/foto5jpg.jpeg" alt="Elena y Raúl" onerror="this.parentNode.classList.add('vacio')">
+        <img data-foto="foto4" src="fotos/foto4.jpg" alt="Elena y Raúl">
       </div>
       <div class="script-title" style="font-size:44px;margin-top:6px">Os esperamos</div>
       <p class="sub-serif">Elena &amp; Raúl · 04 · 09 · 2027</p>
     </section>
-
 
     <section class="sec baraja-sec" id="s9">
       <div class="kicker">Álbum en baraja</div>
@@ -484,21 +461,21 @@ input.err{border-color:#c0392b;box-shadow:0 0 0 2px rgba(192,57,43,.2)}
       <p class="aviso" style="margin-top:-4px">Desliza una carta o usa las flechas para ir pasando</p>
       <div class="baraja-wrap" id="barajaWrap" aria-label="Baraja de cartas con fotos nuestras">
         <div class="baraja-pila" id="barajaPila">
-          <div class="carta-boda" data-zoom="Foto 6 · Elena y Raúl">
-            <img src="fotos/foto6jpg.jpeg" alt="Foto 6 · Elena y Raúl" onerror="this.parentNode.classList.add('vacio')">
-            <div class="carta-pie"><span>Recuerdo 1</span><small>foto6jpg</small></div>
+          <div class="carta-boda" data-zoom="Elena & Raúl · Recuerdo 1">
+            <img data-foto="foto5" src="fotos/foto5.jpg" alt="Elena y Raúl">
+            <div class="carta-pie"><span>Recuerdo 1</span></div>
           </div>
-          <div class="carta-boda" data-zoom="Foto 7 · Elena y Raúl">
-            <img src="fotos/foto7jpg.jpeg" alt="Foto 7 · Elena y Raúl" onerror="this.parentNode.classList.add('vacio')">
-            <div class="carta-pie"><span>Recuerdo 2</span><small>foto7jpg</small></div>
+          <div class="carta-boda" data-zoom="Elena & Raúl · Recuerdo 2">
+            <img data-foto="foto6" src="fotos/foto6.jpg" alt="Elena y Raúl">
+            <div class="carta-pie"><span>Recuerdo 2</span></div>
           </div>
-          <div class="carta-boda" data-zoom="Foto 8 · Elena y Raúl">
-            <img src="fotos/foto8jpg.jpeg" alt="Foto 8 · Elena y Raúl" onerror="this.parentNode.classList.add('vacio')">
-            <div class="carta-pie"><span>Recuerdo 3</span><small>foto8jpg</small></div>
+          <div class="carta-boda" data-zoom="Elena & Raúl · Recuerdo 3">
+            <img data-foto="foto7" src="fotos/foto7.jpg" alt="Elena y Raúl">
+            <div class="carta-pie"><span>Recuerdo 3</span></div>
           </div>
-          <div class="carta-boda" data-zoom="Foto 8 (bis) · Elena y Raúl">
-            <img src="fotos/foto8jpg.jpg" alt="Foto 8 bis · Elena y Raúl" onerror="this.parentNode.classList.add('vacio')">
-            <div class="carta-pie"><span>Recuerdo 4</span><small>foto8jpg</small></div>
+          <div class="carta-boda" data-zoom="Elena & Raúl · Recuerdo 4">
+            <img data-foto="foto8" src="fotos/foto8.jpg" alt="Elena y Raúl">
+            <div class="carta-pie"><span>Recuerdo 4</span></div>
           </div>
         </div>
       </div>
@@ -532,6 +509,34 @@ input.err{border-color:#c0392b;box-shadow:0 0 0 2px rgba(192,57,43,.2)}
 const CORREO   = "raul.frutos93@gmail.com";
 const CLAVE    = "92bee914-2b9c-429b-911f-c8dcba7c1b28";
 const IBAN     = "ES00 0000 0000 0000 0000 0000";
+
+// Carga tolerante de fotos foto1..foto8 (soporta .jpg, .jpeg y .png)
+(function initFotos(){
+  const exts = ['.jpg', '.jpeg', '.png'];
+  document.querySelectorAll('img[data-foto]').forEach(img => {
+    const base = img.dataset.foto;
+    const candidatos = [
+      `fotos/${base}.jpg`,
+      `fotos/${base}.jpeg`,
+      `fotos/${base}.png`,
+      `fotos/${base}.jpg.jpg`,
+      `fotos/${base}.jpg.jpeg`,
+      `fotos/${base}.jpg.png`
+    ];
+    let idx = 0;
+    img.addEventListener('error', () => {
+      idx += 1;
+      if (idx < candidatos.length) {
+        img.src = candidatos[idx];
+      } else {
+        const frame = img.closest('.hero-frame, .lugar-foto, .carta-boda');
+        if (frame) frame.classList.add('vacio');
+        else img.style.display = 'none';
+      }
+    });
+    if (!img.getAttribute('src')) img.src = `fotos/${base}${exts[0]}`;
+  });
+})();
 
 const bgm=document.getElementById('bgm'), audioToggle=document.getElementById('audioToggle');
 let fadeTimer=null, userMuted=false;
@@ -597,8 +602,6 @@ function abrirInvitacion(){
 lacreBtn.addEventListener('click',e=>{e.stopPropagation();abrirInvitacion()});
 sobreCard.addEventListener('click',abrirInvitacion);
 sobreCard.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();abrirInvitacion()}});
-
-
 
 const lightbox=document.getElementById('lightbox');
 const lightboxImg=document.getElementById('lightboxImg');
